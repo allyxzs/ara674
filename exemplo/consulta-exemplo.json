@@ -1,0 +1,1 @@
+{"busca":"","colunas":["id","produto","categoria","preco","token_interno"],"csv":"(cole aqui o conteúdo de produtos.csv)","filtros":["categoria=papelaria","preco>=10"],"ordenar":"-preco","pagina":1,"por_pagina":2}

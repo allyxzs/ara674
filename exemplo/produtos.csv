@@ -1,0 +1,9 @@
+id;produto;categoria;preco;estoque;ativo;atualizado_em;token_interno
+1;Caderno pautado;papelaria;24,90;120;sim;2026-12-01;tok-aaa111
+2;Caneta azul;papelaria;4,50;850;sim;2026-12-02;tok-bbb222
+3;Mochila urbana;bolsas;189,90;35;sim;2026-11-20;tok-ccc333
+4;Garrafa térmica;cozinha;59,90;0;não;2026-10-05;tok-ddd444
+5;Lápis grafite;papelaria;2,90;2000;sim;2026-12-03;tok-eee555
+6;Panela de ferro;cozinha;249,00;12;sim;2026-11-28;tok-fff666
+7;Agenda 2027;papelaria;39,90;64;sim;2026-12-04;tok-ggg777
+8;Bolsa transversal;bolsas;129,90;;sim;2026-12-05;tok-hhh888
