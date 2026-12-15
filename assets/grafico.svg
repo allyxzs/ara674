@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="502" viewBox="0 0 720 502" font-family="Georgia, serif">
+<rect width="720" height="502" fill="#f7efda"/>
+<text x="40" y="46" font-size="24" fill="#26343b">ARA 674 · API para Planilhas</text>
+<text x="40" y="72" font-size="15" fill="#5a6a72">demo local: 8 produtos · 8 colunas · consulta de exemplo devolve 2 linhas</text>
+<text x="40" y="96" font-size="14" fill="#5a6a72">valores distintos por coluna (token_interno mascarado)</text>
+<text x="40" y="144" font-size="15" fill="#26343b">id (int)</text><rect x="300" y="128" width="340.0" height="24" rx="4" fill="#2e7d6b"/><text x="648.0" y="144" font-size="15" fill="#26343b">8 distintos · 0 nulo(s)</text>
+<text x="40" y="188" font-size="15" fill="#26343b">produto (texto)</text><rect x="300" y="172" width="340.0" height="24" rx="4" fill="#c9932b"/><text x="648.0" y="188" font-size="15" fill="#26343b">8 distintos · 0 nulo(s)</text>
+<text x="40" y="232" font-size="15" fill="#26343b">categoria (texto)</text><rect x="300" y="216" width="127.5" height="24" rx="4" fill="#b5533c"/><text x="435.5" y="232" font-size="15" fill="#26343b">3 distintos · 0 nulo(s)</text>
+<text x="40" y="276" font-size="15" fill="#26343b">preco (float)</text><rect x="300" y="260" width="340.0" height="24" rx="4" fill="#3f6d8e"/><text x="648.0" y="276" font-size="15" fill="#26343b">8 distintos · 0 nulo(s)</text>
+<text x="40" y="320" font-size="15" fill="#26343b">estoque (int)</text><rect x="300" y="304" width="297.5" height="24" rx="4" fill="#7a8b3d"/><text x="605.5" y="320" font-size="15" fill="#26343b">7 distintos · 1 nulo(s)</text>
+<text x="40" y="364" font-size="15" fill="#26343b">ativo (bool)</text><rect x="300" y="348" width="85.0" height="24" rx="4" fill="#a05c7a"/><text x="393.0" y="364" font-size="15" fill="#26343b">2 distintos · 0 nulo(s)</text>
+<text x="40" y="408" font-size="15" fill="#26343b">atualizado_em (data)</text><rect x="300" y="392" width="340.0" height="24" rx="4" fill="#4e7f8c"/><text x="648.0" y="408" font-size="15" fill="#26343b">8 distintos · 0 nulo(s)</text>
+<text x="40" y="452" font-size="15" fill="#26343b">token_interno (texto)</text><rect x="300" y="436" width="340.0" height="24" rx="4" fill="#8a5a33"/><text x="648.0" y="452" font-size="15" fill="#26343b">8 distintos · 0 nulo(s)</text>
+<text x="40" y="484" font-size="13" fill="#5a6a72">gerado pelo próprio ara674 · 127.0.0.1:6740 · nada sai da máquina</text></svg>
